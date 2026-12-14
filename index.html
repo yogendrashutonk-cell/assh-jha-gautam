@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Gautam Jha</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111827;color:#f8fafc;font-family:Arial,Helvetica,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px 14px;overflow-x:hidden}
+.card{width:min(100%,430px);padding:26px 20px 24px;text-align:center;border:1px solid #263044;border-radius:28px;background:linear-gradient(145deg,#121b2d,#0c1220 75%);box-shadow:0 0 40px #00d9ff0b;animation:rise .8s ease both}
+.avatar{width:104px;height:104px;object-fit:cover;border-radius:50%;border:4px solid #ffc400;box-shadow:0 0 22px #ffc40070;margin:0 auto 18px;animation:pulse 2.6s ease-in-out infinite}
+.title{font-size:clamp(22px,6vw,30px);font-weight:900;line-height:1.2;margin:0 0 22px;letter-spacing:.3px}
+.markets{color:#ffb900;font-size:16px;font-weight:800;margin:0 0 24px}
+.desc{font-size:15px;line-height:1.5;font-weight:600;margin:0 0 24px}
+.join{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:64px;padding:14px 12px;border-radius:15px;background:#1ec45b;color:#06120b;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 0 0 1px #1ec45b,0 0 22px #1ec45b45;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;animation:glow 2s ease-in-out infinite}
+.join:before{content:"";position:absolute;inset:0;transform:translateX(-130%) skewX(-20deg);background:linear-gradient(90deg,transparent,#ffffff55,transparent);animation:shine 3.2s ease-in-out infinite}
+.join span{position:relative}
+.features{margin:22px 0;display:grid;gap:12px}
+.feature{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 12px;background:#0b1220;border:1px solid #71500b;border-radius:16px;animation:fade .7s both}
+.feature:nth-child(2){animation-delay:.15s}
+.feature:nth-child(3){animation-delay:.3s}
+.ico{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid #946900;border-radius:12px;color:#ffb900;font-size:22px}
+.feature strong{display:block;font-size:15px;margin-bottom:5px}
+.feature small{display:block;color:#a7afbd;font-size:12px;line-height:1.35}
+.foot{font-size:12px;color:#929bac;margin-top:18px}
+.foot b{color:#22c55e}
+
+.timer-box{
+  margin:18px 0;
+  padding:15px;
+  background:#0b1220;
+  border:1px solid #71500b;
+  border-radius:15px;
+}
+.timer-label{
+  color:#a7afbd;
+  font-size:13px;
+  margin-bottom:8px;
+}
+.timer{
+  color:#ffb900;
+  font-size:34px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.timer-note{
+  color:#929bac;
+  font-size:11px;
+  margin-top:7px;
+}
+
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 16px #ffc40055}50%{box-shadow:0 0 28px #ffc400aa}}
+@keyframes glow{0%,100%{box-shadow:0 0 14px #1ec45b40}50%{box-shadow:0 0 28px #1ec45b90}}
+@keyframes shine{0%,45%{transform:translateX(-130%) skewX(-20deg)}75%,100%{transform:translateX(130%) skewX(-20deg)}}
+
+@media(max-width:360px){
+.card{padding:22px 15px}
+.avatar{width:90px;height:90px}
+.join{font-size:15px;min-height:58px}
+.feature{padding:12px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation:none!important;transition:none!important}
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1051768697954197');
+fbq('track','PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1051768697954197&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+</head>
+
+<body>
+
+<main class="card">
+
+<img class="avatar" src="GJ.jpg" alt="Gautam Jha logo">
+
+<h1 class="title">Gautam Jha(Stock Learner)</h1>
+
+<p class="markets">NIFTY • BANKNIFTY • SENSEX</p>
+
+<p class="desc">
+Clear market calls. Timely updates.<br>
+One focused trading community
+</p>
+
+<a class="join" href="https://telegram.me/+gyJAFPNroFkyM2Fl" target="_blank" rel="noopener">
+<span>➤</span>
+<span>JOIN TELEGRAM CHANNEL</span>
+</a>
+
+<!-- 60 Second Timer -->
+<div class="timer-box">
+  <div class="timer-label">REDIRECTING TO TELEGRAM IN</div>
+  <div class="timer" id="countdown">60</div>
+  <div class="timer-note">Please wait while we redirect you</div>
+</div>
+
+<section class="features">
+
+<article class="feature">
+<div class="ico">↗</div>
+<div>
+<strong>Daily Market Calls</strong>
+<small>Actionable updates, shared consistently</small>
+</div>
+<div class="ico">✓</div>
+</article>
+
+<article class="feature">
+<div class="ico">◎</div>
+<div>
+<strong>95% Accuracy Confirm</strong>
+<small>Research-led levels with a clear view</small>
+</div>
+<div class="ico">★</div>
+</article>
+
+<article class="feature">
+<div class="ico">♙</div>
+<div>
+<strong>10+ Years Experience</strong>
+<small>Perspective built through market cycles</small>
+</div>
+<div class="ico">✓</div>
+</article>
+
+</section>
+
+<a class="join" href="https://telegram.me/+gyJAFPNroFkyM2Fl" target="_blank" rel="noopener">
+<span>➤</span>
+<span>JOIN TELEGRAM CHANNEL</span>
+</a>
+
+<p class="agency-credit">
+<a href="https://telegram.me/+gyJAFPNroFkyM2Fl"
+target="_blank"
+rel="noopener noreferrer"
+style="color:#ffffff!important;text-decoration:none;">
+↗️
+</a>
+</p>
+
+<p class="foot">
+Educational content only. Market investments involve risk.
+</p>
+
+</main>
+
+<script>
+(function(){
+
+  let seconds = 60;
+  const countdown = document.getElementById("countdown");
+
+  const telegramURL = "https://telegram.me/+gyJAFPNroFkyM2Fl";
+
+  const timer = setInterval(function(){
+
+    seconds--;
+
+    countdown.textContent = seconds;
+
+    if(seconds <= 0){
+
+      clearInterval(timer);
+
+      window.location.href = telegramURL;
+
+    }
+
+  },1000);
+
+})();
+</script>
+
+<script async src="/.netlify/scripts/hud?variant=public"
+data-nf-variant="public"
+data-netlify-site-id="422b13d0-d43e-4dfb-b002-958403193c8e"
+data-app-host="app.netlify.com"
+data-account-tier="free">
+</script>
+
+</body>
+</html>
